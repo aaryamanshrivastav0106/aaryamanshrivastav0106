@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" role="img" aria-label="Aaryaman Shrivastav — GitHub Profile Masthead">
+  <rect width="860" height="270" rx="6" fill="#ECEEE8"/>
+  <rect x="0.5" y="0.5" width="859" height="269" rx="6" fill="none" stroke="#D2D6CD" stroke-width="1"/>
+
+  <!-- Subtle architectural grid -->
+    <line x1="140" y1="0" x2="140" y2="270" stroke="#E2E5DD" stroke-width="1"/>
+  <line x1="280" y1="0" x2="280" y2="270" stroke="#E2E5DD" stroke-width="1"/>
+  <line x1="430" y1="0" x2="430" y2="270" stroke="#E2E5DD" stroke-width="1"/>
+  <line x1="580" y1="0" x2="580" y2="270" stroke="#E2E5DD" stroke-width="1"/>
+  <line x1="720" y1="0" x2="720" y2="270" stroke="#E2E5DD" stroke-width="1"/>
+    <line x1="0" y1="44" x2="860" y2="44" stroke="#E2E5DD" stroke-width="1"/>
+  <line x1="0" y1="226" x2="860" y2="226" stroke="#E2E5DD" stroke-width="1"/>
+
+  <!-- Registration corner marks -->
+  <path d="M18 14 v8 M14 18 h8 M842 14 v8 M838 18 h8 M18 248 v8 M14 252 h8 M842 248 v8 M838 252 h8" stroke="#8D94A1" stroke-width="1" fill="none"/>
+
+  <!-- Top editorial bar -->
+  <rect x="36" y="21" width="7" height="7" fill="#1F45FF"/>
+  <text x="52" y="28" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.8" fill="#5C6370">INDEX // 00</text>
+  <text x="580" y="28" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.4" fill="#8D94A1" text-anchor="end">AARYAMANSHRIVASTAV0106</text>
+  <circle cx="816" cy="24.5" r="3.5" fill="#E8452A"/>
+  <text x="804" y="28" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.4" fill="#5C6370" text-anchor="end">NEW DELHI, IN</text>
+
+  <!-- Primary Typography: Swiss Neo-Grotesk + Editorial Italic Serif -->
+  <text x="36" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.8" fill="#161920">AARYAMAN</text>
+  <text x="38" y="176" font-family="Georgia, 'Times New Roman', Times, serif" font-size="48" font-style="italic" font-weight="400" letter-spacing="-0.6" fill="#161920">Shrivastav</text>
+
+  <!-- Minimalist descriptor line -->
+  <line x1="38" y1="198" x2="70" y2="198" stroke="#E8452A" stroke-width="2"/>
+  <text x="80" y="202" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="0.6" fill="#5C6370">Systems, local AI, offensive security &amp; local-first tools</text>
+
+  <!-- Geometric Optical / Routing Emblem (Right Column) -->
+  <g transform="translate(715, 135)">
+    <!-- Outer calibration ring -->
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#D2D6CD" stroke-width="1"/>
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#D2D6CD" stroke-width="1" stroke-dasharray="3 4"/>
+    <!-- Asymmetric Swiss arc -->
+    <path d="M 0 -68 A 68 68 0 0 1 68 0" fill="none" stroke="#1F45FF" stroke-width="2.2"/>
+    <path d="M -52 0 A 52 52 0 0 1 0 -52" fill="none" stroke="#E8452A" stroke-width="2"/>
+    <!-- Crosshair & 45-deg vector -->
+    <line x1="-80" y1="0" x2="80" y2="0" stroke="#D2D6CD" stroke-width="1"/>
+    <line x1="0" y1="-80" x2="0" y2="80" stroke="#D2D6CD" stroke-width="1"/>
+    <line x1="-48" y1="48" x2="48" y2="-48" stroke="#161920" stroke-width="1.2"/>
+    <!-- Inner diamond prism -->
+    <polygon points="0,-24 24,0 0,24 -24,0" fill="#F5F6F2" stroke="#161920" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="5" fill="#1F45FF"/>
+    <!-- Satellite nodes -->
+    <circle cx="48" cy="-48" r="4" fill="#E8452A"/>
+    <circle cx="-48" cy="48" r="3.5" fill="#ECEEE8" stroke="#161920" stroke-width="1.4"/>
+    <rect x="65" y="-3" width="6" height="6" fill="#1F45FF"/>
+  </g>
+
+  <!-- Bottom Index Strip -->
+  <text x="36" y="251" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#5C6370">01 / TECHFOUNDRY</text>
+  <text x="235" y="251" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#5C6370">02 / R00TGEIST</text>
+  <text x="430" y="251" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#5C6370">03 / LOCAL-FIRST SYSTEMS</text>
+  <text x="824" y="251" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#1F45FF" text-anchor="end">AARYAMAN.XYZ</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 74" width="860" height="74" role="img" aria-label="Profile colophon">
+  <rect width="860" height="74" rx="5" fill="#ECEEE8"/>
+  <rect x="0.5" y="0.5" width="859" height="73" rx="5" fill="none" stroke="#D2D6CD" stroke-width="1"/>
+  <rect x="24" y="32" width="8" height="8" fill="#1F45FF"/>
+  <rect x="35" y="32" width="8" height="8" fill="#E8452A"/>
+  <text x="56" y="40" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.6" fill="#161920">[ EOF // AARYAMAN.XYZ ]</text>
+  <text x="836" y="40" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#5C6370" text-anchor="end">GITHUB.COM/AARYAMANSHRIVASTAV0106</text>
+</svg>
